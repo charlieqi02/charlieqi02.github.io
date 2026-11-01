@@ -19,6 +19,10 @@ My name is Zhisheng Qi. I am a Ph.D. student in Computer Science at the [Univers
 
 # News
 ## 2026
+ * **[10]** 📚 Paper [Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval](https://arxiv.org/pdf/2610.14465) is now available on arXiv!
+ * **[09]** 📚 One paper [Benchmarking Multi-Modal Graph-Based Social Media Popularity Prediction](https://arxiv.org/abs/2606.27539) has been accepted at the NeurIPS 2026 Evaluations & Datasets Track!
+ * **[09]** 🏆 Received NSF travel award for the SDM 2026 Doctoral Forum. See you in Salt Lake City!
+ * **[08]** 📚 One paper accepted at ACM AI Leadership Summit 2026: [Explainable benchmark for post-wildfire debris flow prediction](https://arxiv.org/pdf/2610.07358)!
  * **[08]** <strong><span style="color:#ff3b3b;"> 🎓 We moved to UGA! KIND Lab is now at the University of Georgia in Athens, Georgia. 🐶 Go Dawgs! </span></strong>
  * **[05]** 🎉 Paper [Benchmarking Knowledge-Extraction Attack and Defense on Retrieval-Augmented Generation](https://arxiv.org/pdf/2602.09319) accepted at KDD'26 B&D Track! <br><strong><span style="color:#ff3b3b;">Selected for Oral Presentation; Acceptance Rate: 4.5%</span></strong>
  * **[05]** 🎉 Paper [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](https://arxiv.org/pdf/2502.11371) accepted at KDD'26 B&D Track!
