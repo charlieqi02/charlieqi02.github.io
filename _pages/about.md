@@ -7,18 +7,23 @@ redirect_from:
   - /about.html
 ---
 
-My name is Zhisheng Qi. I am a Ph.D. student in Computer Science at the [University of Georgia School of Computing](https://www.computing.uga.edu/), working with Prof. [Yu Wang](https://yuwang0103.github.io/) at [KIND Lab](https://kindlab-fly.github.io/).
+I am Zhisheng Qi, a Ph.D. student in Computer Science at the [University of Georgia School of Computing](https://www.computing.uga.edu/) and a member of [KIND Lab](https://kindlab-fly.github.io/).
 
+My research focuses on AI agents for biochemical research and drug discovery, particularly protein–ligand interactions and molecular design. My broader goal is to advance neural-symbolic agentic intelligence: combining the flexibility of neural models with structured knowledge, explicit reasoning, and computational tools to address complex scientific problems.
+
+This direction builds on my previous research in social network analysis, structured knowledge retrieval, and retrieval-augmented generation (RAG), including RAG safety. Across these projects, I have explored how models capture relationships, access external knowledge, and respond when that knowledge is manipulated. I now bring these interests to scientific agents, studying how they can use biological and chemical knowledge to guide reasoning, select tools, and support molecular discovery and design.
 
 # Research Interests
- * Agentic retrieval-augmented generation (RAG) Reasoning
- * Agentic RAG safety (knowledge poisoning) and privacy (knowledge extraction)
- * Neural-symbolic agentic intelligence
- * Social network simulation and analysis
+
+ * AI Agents for Biochemistry and Drug Discovery
+ * Agentic Reasoning, Tool Use, and Knowledge Retrieval
+ * Neural-Symbolic Learning and Reasoning
 
 
 # News
 ## 2026
+ * **[11]** 🎉 Received an Honorable Mention at the SDM 2026 Doctoral Forum for the presentation, “[Toward Trustworthy Neural-Symbolic Agentic Intelligence: Reasoning and Action over Structured Knowledge.](/files/SDM26_Zhisheng_Qi.pdf)”
+ * **[10]** 📚 One paper has been accepted at IEEE Big Data 2026.
  * **[10]** 📚 Paper [Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval](https://arxiv.org/pdf/2610.14465) is now available on arXiv!
  * **[09]** 📚 One paper [Benchmarking Multi-Modal Graph-Based Social Media Popularity Prediction](https://arxiv.org/abs/2606.27539) has been accepted at the NeurIPS 2026 Evaluations & Datasets Track!
  * **[09]** 🏆 Received NSF travel award for the SDM 2026 Doctoral Forum. See you in Salt Lake City!
