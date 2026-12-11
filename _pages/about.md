@@ -9,9 +9,9 @@ redirect_from:
 
 I am Zhisheng Qi, a Ph.D. student in Computer Science at the [University of Georgia School of Computing](https://www.computing.uga.edu/) and a member of [KIND Lab](https://kindlab-fly.github.io/).
 
-My research focuses on AI agents for biochemical research and drug discovery, particularly protein–ligand interactions and molecular design. My broader goal is to advance neural-symbolic agentic intelligence: combining the flexibility of neural models with structured knowledge, explicit reasoning, and computational tools to address complex scientific problems.
+My research focuses on structured knowledge retrieval and AI agents for drug discovery. My broader goal is to advance neural-symbolic agentic intelligence by integrating neural models with structured knowledge, explicit reasoning, and computational tools to address complex scientific problems.
 
-This direction builds on my previous research in social network analysis, structured knowledge retrieval, and retrieval-augmented generation (RAG), including RAG safety. Across these projects, I have explored how models capture relationships, access external knowledge, and respond when that knowledge is manipulated. I now bring these interests to scientific agents, studying how they can use biological and chemical knowledge to guide reasoning, select tools, and support molecular discovery and design.
+My work in social network analysis, retrieval-augmented generation (RAG), and RAG safety has shaped my interest in how models represent relationships, retrieve relevant knowledge, and reason reliably with external information. Building on this foundation, I study how agents can connect biological and chemical knowledge with computational tools to support molecular discovery and design.
 
 # Research Interests
 
